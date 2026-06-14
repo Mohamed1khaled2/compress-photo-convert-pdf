@@ -83,3 +83,13 @@ body {
 .pulse-animation {
   animation: pulse-subtle 3s infinite ease-in-out;
 }
+
+/* Safe area for iOS home bar */
+.safe-area-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+html, body {
+  height: 100%;
+  overscroll-behavior-y: none;
+}
